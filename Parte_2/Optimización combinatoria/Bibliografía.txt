@@ -8,8 +8,8 @@ B. La Infraestructura Geográfica Oficial (Para confirmar qué es autovía libre
 
 Instituto Geográfico Nacional (IGN). (2026). Centro de Descargas: Base Topográfica Nacional (Red de Transportes). Ministerio de Transportes y Movilidad Sostenible. Gobierno de España. Recuperado el 10 de octubre de 2026, de https://centrodedescargas.cnig.es/CentroDescargas/index.jsp
 
-C. El consumo de combustible 
-https://www.auto-data.net/es/toyota-corolla-vii-e100-1.6-si-114hp-3351
+C. El consumo de combustible (Seat León IV 1.5 TSI 150 CV, consumo combinado WLTP 5.5-6.3 L/100 km):
+https://www.auto-data.net/es/seat-leon-iv-1.5-tsi-150hp-39368
 
 D. El precio del combustible 
 Ministerio para la Transición Ecológica y el Reto Demográfico. (2026). Geoportal Gasolineras: Localización y precio de instalaciones de repostaje. Gobierno de España. Recuperado el 10 de octubre de 2026, de https://geoportalgasolineras.es

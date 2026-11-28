@@ -34,7 +34,7 @@ def crear_problema_tsp(
             "47 capitales provinciales de Espana peninsular.\n"
             "Matriz de costos totales en EUR calculada a partir del Modelo de Costo:\n"
             "C_total = C_combustible + C_peajes + (Tiempo_h * Valor_Hora).\n"
-            "Vehiculo de referencia: Toyota Corolla Berlina 1995 (E100, consumo 7.3 L/100 km).\n"
+            "Vehiculo de referencia: Seat Leon IV 1.5 TSI (150 CV, consumo 5.5 L/100 km).\n"
             "Fuentes: OSRM Table API, Red de Carreteras del Estado (MITMA), INE (ETCL)."
         )
 

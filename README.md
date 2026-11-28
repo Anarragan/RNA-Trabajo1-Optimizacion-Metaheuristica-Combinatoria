@@ -118,7 +118,7 @@ python run.py --algo pso --config configs/CLI_defaults_rosenbrock.json
 
 Resolución del Problema del Viajante de Comercio Asimétrico (**ATSP**) sobre las 47 capitales peninsulares usando dos metaheurísticas bioinspiradas: Colonia de Hormigas (`ACO`) y Algoritmo Genético (`GA`).
 El modelo optimiza el costo económico total considerando:
-- **Combustible:** Toyota Corolla 1995 E100 (consumo mixto 7.3 L/100 km).
+- **Combustible:** Seat León IV 1.5 TSI 150 CV (consumo mixto 5.5 L/100 km, gasolina 95 a 1.55 €/L).
 - **Peajes:** Tarifas oficiales de autopistas en España.
 - **Tiempo del vendedor:** Coste horario laboral (referencia INE: 25.0 €/h).
 

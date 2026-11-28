@@ -21,9 +21,9 @@ Por tanto, el problema se modela estrictamente como un **ATSP** con matrices com
 ## 2. Modelo Económico y Vehículo de Referencia
 
 ### Vehículo seleccionado
-- **Modelo:** Toyota Corolla Berlina 1995 (E100), motor 1.6 Si (114 CV).
-- **Consumo combinado:** $7.3\text{ L} / 100\text{ km}$ (gasolina regular).
-- **Fuente de consumo:** [Auto-Data.net (Toyota Corolla VII E100)](https://www.auto-data.net/es/toyota-corolla-vii-e100-1.6-si-114hp-3351).
+- **Modelo:** Seat León IV, motor 1.5 TSI (150 CV).
+- **Consumo combinado (WLTP):** $5.5\text{ L} / 100\text{ km}$ (rango oficial $5.5\text{–}6.3\text{ L} / 100\text{ km}$, gasolina 95).
+- **Fuente de consumo:** [Auto-Data.net (Seat León IV 1.5 TSI)](https://www.auto-data.net/es/seat-leon-iv-1.5-tsi-150hp-39368).
 
 ### Función de Costo Total
 El costo monetario total de un recorrido se compone de tres pilares:
@@ -31,7 +31,7 @@ El costo monetario total de un recorrido se compone de tres pilares:
 $$\text{Costo Total} = C_{\text{combustible}} + C_{\text{peajes}} + (T_{\text{horas}} \times \text{Valor\_Hora})$$
 
 1. **Costo de Combustible ($C_{\text{combustible}}$):**
-   $$C_{\text{combustible}} = \text{Distancia (km)} \times \left(\frac{7.3}{100}\right) \times \text{Precio Medio Gasolina (€/L)}$$
+   $$C_{\text{combustible}} = \text{Distancia (km)} \times \left(\frac{5.5}{100}\right) \times \text{Precio Gasolina 95 (1.55 €/L)}$$
    Precios de combustible tomados de las estadísticas oficiales del Geoportal del Ministerio para la Transición Ecológica y el Reto Demográfico.
 
 2. **Costo de Peajes ($C_{\text{peajes}}$):**
@@ -57,7 +57,7 @@ Todos los datos están congelados en `Parte_2/Optimización combinatoria/Informa
 | `ciudades_espana.csv` | Coordenadas $(x,y) = (\text{lon}, \text{lat})$ y nombres de las 47 capitales peninsulares. |
 | `distancias_espana_km.csv` | Matriz $47 \times 47$ de distancias reales de conducción en carretera (km). |
 | `tiempos_espana_h.csv` | Matriz $47 \times 47$ de tiempos reales de viaje (horas). |
-| `combustible_espana_eur.csv` | Matriz $47 \times 47$ con el costo en combustible (€) según el Toyota Corolla. |
+| `combustible_espana_eur.csv` | Matriz $47 \times 47$ con el costo en combustible (€) según el Seat León IV 1.5 TSI. |
 | `peajes_espana_eur.csv` | Matriz $47 \times 47$ con los costos de peajes de autopista (€). |
 | `costos_totales_espana_eur.csv` | Matriz $47 \times 47$ consolidada para el valor de hora por defecto (25.0 €/h). |
 | `260306-catalogorce2025.zip` | Shapefile oficial del Catálogo de la Red de Carreteras del Estado (MITMA) para renderizado geográfico con GeoPandas. |
